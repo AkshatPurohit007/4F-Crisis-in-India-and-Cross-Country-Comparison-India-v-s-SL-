@@ -1,0 +1,2 @@
+# 4F-Crisis-in-India-and-Cross-Country-Comparison-India-v-s-SL-
+Excel early-warning model for Food, Fuel, Fertiliser, and Finance stress via Kaminsky–Reinhart Z-scores (2019–2020 baseline) and lag regressions on food inflation. Late-2026 shocks push India to a ~5-sigma peak, while ~11 months of import cover in forex reserves prevents a Sri Lanka-style breakdown. Includes workbook, notes, and report.
